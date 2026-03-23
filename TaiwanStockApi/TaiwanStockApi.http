@@ -1,0 +1,6 @@
+@TaiwanStockApi_HostAddress = http://localhost:5277
+
+GET {{TaiwanStockApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

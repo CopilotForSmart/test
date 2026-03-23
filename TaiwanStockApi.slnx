@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaiwanStockApi.Tests/TaiwanStockApi.Tests.csproj" />
+  <Project Path="TaiwanStockApi/TaiwanStockApi.csproj" />
+</Solution>
